@@ -37,6 +37,24 @@ result:
 result:
 ![image](https://github.com/user-attachments/assets/4dea4b4f-33b7-4ff5-92d7-b482309de004)
 
+## Find a single card
+```ruby
+{
+  card(id: 4) {
+    name
+    assignees {
+      id
+      email
+    }
+  }
+}
+```
+
+result:
+
+![image](https://github.com/user-attachments/assets/838da7d1-1675-4b34-9d8b-b98dfd7bbf29)
+
+
 ## List Cards Query
 ```ruby
  {
@@ -92,8 +110,9 @@ Previous Page
 
 <img width="1011" alt="Screenshot 2025-04-06 at 3 09 34 PM" src="https://github.com/user-attachments/assets/853a6cf6-b01e-4e45-89f8-c30b578126bd" />
 
+# Mutations
 
-# Mutation for Create a Board 
+## Mutation for Create a Board 
 
 ```ruby 
 mutation{
@@ -110,7 +129,7 @@ result
 
 ![Screenshot 2025-04-06 at 11 59 58 a m](https://github.com/user-attachments/assets/a6e3d65a-7ece-486a-af1e-3a03cd91dc4b)
 
-# Mutation for Create a Card
+## Mutation for Create a Card
 ```ruby
 mutation {
   addCard(
@@ -128,7 +147,7 @@ result
 
 ![image](https://github.com/user-attachments/assets/e4064718-f31a-4a86-b774-f68bd78a3f2f)
 
-# Mutation to assign a card 
+## Mutation to assign a card 
 ```ruby
 mutation {
   assignCard(input: {cardId: "1", userId: "4"}) {
@@ -147,7 +166,7 @@ mutation {
 result:
 ![image](https://github.com/user-attachments/assets/07b2fd84-d3d1-40e9-bb05-c602284fbdf4)
 
-# Mutation to unassign a card
+## Mutation to unassign a card
 ```ruby
 mutation {
   unassignCard(input: {cardId: "1", userId: "4"}) {
@@ -166,7 +185,7 @@ mutation {
 result:
 ![image](https://github.com/user-attachments/assets/4184494d-9535-4fc1-8961-1f68a5eec0e3)
 
-# Update a Card Mutation
+## Update a Card Mutation
 
 ```ruby
 mutation {
@@ -182,7 +201,7 @@ mutation {
 result:
 ![image](https://github.com/user-attachments/assets/aab057bb-a477-42fa-963c-4600fdba8109)
 
-# Remove a Card mutation
+## Remove a Card mutation
 ```ruby
 mutation {
   removeCard(input: {id: "1"}) {
