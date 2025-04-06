@@ -44,4 +44,22 @@ mutation {
 result 
 
 ![image](https://github.com/user-attachments/assets/e4064718-f31a-4a86-b774-f68bd78a3f2f)
+
+# Mutation to assign a card 
+```ruby
+mutation {
+  assignCard(input: {cardId: "1", userId: "4"}) {
+    card {
+      id
+      name
+      assignees {
+        id
+        email
+      }
+    }
+  }
+}
+```
  
+result:
+![image](https://github.com/user-attachments/assets/07b2fd84-d3d1-40e9-bb05-c602284fbdf4)
