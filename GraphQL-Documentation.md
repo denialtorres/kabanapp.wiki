@@ -9,6 +9,89 @@ Don't Forget to include the bearer token in the `Headers`
   }
 ```
 
+# Queries
+## List Boards Query
+```ruby
+{
+  boards {
+    id
+    name
+  }
+}
+```
+
+result:
+![image](https://github.com/user-attachments/assets/a62a84b2-e5f9-44eb-8457-790eb1d8ab21)
+
+
+## List a Single Board Query
+```ruby
+{
+  board(id: 2) {
+    id
+    name
+  }
+}
+```
+
+result:
+![image](https://github.com/user-attachments/assets/4dea4b4f-33b7-4ff5-92d7-b482309de004)
+
+## List Cards Query
+```ruby
+ {
+  cards {
+    nodes {
+      id
+      name
+    }
+    pageInfo {
+      endCursor
+    }
+  }
+}
+```
+
+result
+![image](https://github.com/user-attachments/assets/f71e16de-491c-4a9f-9bc9-a9a1fe09f4aa)
+
+
+Next page
+```ruby
+{
+  cards(after:"MTA") {
+    nodes {
+      id
+      name
+    }
+    pageInfo {
+      endCursor
+    }
+  }
+}
+```
+
+<img width="860" alt="Screenshot 2025-04-06 at 3 08 23 PM" src="https://github.com/user-attachments/assets/58494956-ed38-40da-84fd-1058f48127bb" />
+
+
+Previous Page
+
+```ruby
+{
+  cards(before:"MTA") {
+    nodes {
+      id
+      name
+    }
+    pageInfo {
+      endCursor
+    }
+  }
+}
+```
+
+<img width="1011" alt="Screenshot 2025-04-06 at 3 09 34 PM" src="https://github.com/user-attachments/assets/853a6cf6-b01e-4e45-89f8-c30b578126bd" />
+
 
 # Mutation for Create a Board 
 
