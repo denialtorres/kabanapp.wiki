@@ -98,3 +98,15 @@ mutation {
 
 result:
 ![image](https://github.com/user-attachments/assets/aab057bb-a477-42fa-963c-4600fdba8109)
+
+# Remove a Card mutation
+```ruby
+mutation {
+  removeCard(input: {id: "1"}) {
+    id
+  }
+}
+```
+
+![image](https://github.com/user-attachments/assets/c1809a30-42de-4184-939e-361a28eabf01)
+
