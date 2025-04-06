@@ -3,6 +3,12 @@ To test the GraphQL queries/mutations go to https://demoapp-daniel.fun/graphiql
 
 Don't Forget to include the bearer token in the `Headers` 
 
+```
+   {
+    "authorization": "Bearer 5BCUMV7vuc_c-hQEZm4R42XEz9sM-CkLfgMyq-kBXq6SvhzyXeE_fo3o8dud"
+  }
+```
+
 
 # Mutation for Create a Board 
 
@@ -21,3 +27,21 @@ result
 
 ![Screenshot 2025-04-06 at 11 59 58 a m](https://github.com/user-attachments/assets/a6e3d65a-7ece-486a-af1e-3a03cd91dc4b)
 
+# Mutation for Create a Card
+```ruby
+mutation {
+  addCard(
+    input: {name: "First Card Created from graphqp", description: "this is the description", boardId: "2", status: TO_DO}
+  ) {
+    id
+    name
+    description
+    status
+  }
+}
+```
+
+result 
+
+![image](https://github.com/user-attachments/assets/e4064718-f31a-4a86-b774-f68bd78a3f2f)
+ 
