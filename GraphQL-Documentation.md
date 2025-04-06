@@ -83,4 +83,18 @@ mutation {
 result:
 ![image](https://github.com/user-attachments/assets/4184494d-9535-4fc1-8961-1f68a5eec0e3)
 
+# Update a Card Mutation
+
+```ruby
+mutation {
+  updateCard(
+    input: {id: "1", description: "update from graphql", status: IN_PROGRESS}
+  ) {
+    description
+    status
+  }
+}
 ```
+
+result:
+![image](https://github.com/user-attachments/assets/aab057bb-a477-42fa-963c-4600fdba8109)
