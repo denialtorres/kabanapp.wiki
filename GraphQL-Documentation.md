@@ -63,3 +63,24 @@ mutation {
  
 result:
 ![image](https://github.com/user-attachments/assets/07b2fd84-d3d1-40e9-bb05-c602284fbdf4)
+
+# Mutation to unassign a card
+```ruby
+mutation {
+  unassignCard(input: {cardId: "1", userId: "4"}) {
+    card {
+      id
+      name
+      assignees {
+        id
+        email
+      }
+    }
+  }
+}
+```
+
+result:
+![image](https://github.com/user-attachments/assets/4184494d-9535-4fc1-8961-1f68a5eec0e3)
+
+```
